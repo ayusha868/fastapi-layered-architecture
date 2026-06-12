@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files (Python runtime junk)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Never upload your local copy of libraries)
+.venv/
+venv/
+ENV/
+env/
+
+# Databases (Crucial: Keep your local SQLite file off GitHub)
+*.db
+*.sqlite3
+
+# Environment Variables & Secrets (Where API keys are stored)
+.env
+.env.*
+secret_token.txt
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE Configurations
+.vscode/
+.idea/
